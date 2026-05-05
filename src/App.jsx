@@ -404,20 +404,21 @@ function Dashboard({
       <div className="grid items-start gap-10 lg:grid-cols-12 lg:gap-12">
         <div className="lg:col-span-7">
           <div className="text-[11px] uppercase tracking-[0.3em] text-stone-500">
-            B2B inventory exchange
+            Inventory exchange
           </div>
           <h1
-            className="mt-3 text-4xl leading-[1.05] text-stone-900 sm:text-5xl lg:text-6xl"
+            className="mt-3 text-4xl leading-[0.98] text-stone-900 sm:text-5xl lg:text-[4.5rem]"
             style={{ fontFamily: "'Fraunces', serif", fontWeight: 400 }}
           >
-            Move excess inventory,
+            Buy, Sell and Exchange
             <br />
-            <span className="italic text-[#9C4A2A]">with more control.</span>
+            <span
+              className="block text-[#9C4A2A]"
+              style={{ fontWeight: 500, letterSpacing: "-0.03em" }}
+            >
+              Your Stock
+            </span>
           </h1>
-          <p className="mt-5 max-w-xl leading-relaxed text-stone-600">
-            Upload slow-moving stock, browse partner inventory, and submit
-            exchange requests through a clean review flow for wholesale teams.
-          </p>
           <div className="mt-7 flex flex-wrap items-center gap-3">
             <button
               onClick={onAddStock}
